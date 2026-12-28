@@ -11,7 +11,7 @@ def sobek():
 if st.session_state.sobek:
     st.title(":red[1 Januari 2027]")
     st.write(f"Selamat Tahun Baru, {nama}!")
-    st.ballons()
+    st.balloons()
     st.button("Pesta lagi")        
 
 else:
